@@ -1,1 +1,1 @@
-MMDLI Tech saytının hazır faylları: https://isaaholic.github.io/mmdli/
+MMDLI Tech saytının hazır faylları: https://isammdli.cyou/
