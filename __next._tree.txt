@@ -1,0 +1,5 @@
+:HL["/mmdli/_next/static/chunks/14ilae7fqbuz-.css","style"]
+:HL["/mmdli/_next/static/media/geologica-s.p.2sa89euntdcib.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"(home)","h":112,"c":"$Q2"}]]
+0:{"b":"c_QnVC4xGkgErVngxTVdC","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
