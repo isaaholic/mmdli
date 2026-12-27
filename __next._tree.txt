@@ -1,5 +1,5 @@
-:HL["/_next/static/chunks/2j70jksf7x9l9.css","style"]
+:HL["/_next/static/chunks/1krcmhory239v.css","style"]
 :HL["/_next/static/media/geologica-s.p.2sa89euntdcib.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"(home)","h":112,"c":"$Q2"}]]
-0:{"b":"UcejVh2KvJbckYrekxCc_","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"ooJE2le9iVZjW267G1eLW","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
