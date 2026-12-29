@@ -1,0 +1,6 @@
+:HL["/_next/static/chunks/1s9dejbtam8g0.css","style"]
+:HL["/_next/static/media/geologica-s.p.2sa89euntdcib.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"admin-panel","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"az","s":[]},"h":393328,"c":"$Q2"}]]
+0:{"b":"5r38_wlG3AuXMRHdEkTZL","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
