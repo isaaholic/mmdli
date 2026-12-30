@@ -2,4 +2,4 @@
 :HL["/_next/static/media/geologica-s.p.2sa89euntdcib.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"(home)","h":112,"c":"$Q2"}]]
-0:{"b":"5r38_wlG3AuXMRHdEkTZL","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"2SKww8_V3nJdH813wopBM","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
